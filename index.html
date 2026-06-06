@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en" class="vh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Patil | Parallel Universe</title>
+    <meta name="description" content="Parallel Universe portfolio of Rahul Patil, Founder & CSO of Tensor Talezz. Exploring ideas beyond boundaries.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="vh">
+
+    <!-- CUSTOM CURSOR TRAIL (Standard pointer remains visible for perfect usability) -->
+    <div class="custom-cursor-glow"></div>
+
+    <!-- PRELOADER (Original high-resolution transparent gears) -->
+    <div class="preload">
+        <!-- Four Corner Gears -->
+        <div class="corner-gear gear-top-left">
+            <img src="Assets/gear3.png" alt="Small Gear TL" class="gear-tl">
+        </div>
+        <div class="corner-gear gear-top-right">
+            <img src="Assets/gear3.png" alt="Small Gear TR" class="gear-tr">
+        </div>
+        <div class="corner-gear gear-bottom-left">
+            <img src="Assets/gear2.png" alt="Medium Gear BL" class="gear-bl">
+        </div>
+        <div class="corner-gear gear-bottom-right">
+            <img src="Assets/gear2.png" alt="Medium Gear BR" class="gear-br">
+        </div>
+
+        <div class="gears-assembly">
+            <div class="gear-group gear-center">
+                <button type="button" class="load-line">
+                    <svg viewBox="0 0 466 466" fill="none" xmlns="http://www.w3.org/2000/svg" class="load-circle-svg">
+                        <path d="M233 1C361.13 1 465 104.87 465 233C465 361.13 361.13 465 233 465C104.87 465 1 361.13 1 233C1 105.537 103.791 2.08262 231 1.00844L232 1" stroke="#E1D9C1"/>
+                    </svg>
+                    <div class="pre-button">enter the universe</div>
+                </button>
+                <div class="gear-container gear-container-1">
+                    <img src="Assets/gear1.png" alt="Main Center Gear" class="gear1">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GLOBAL COSMIC BACKGROUNDS -->
+    <div class="global-bg-stars"></div>
+    <div class="global-bg-nebula"></div>
+
+    <!-- MAIN HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span>RP</span><span class="logo-dot">.</span>
+            </a>
+            
+            <nav class="header-menu">
+                <ul class="nav-links">
+                    <li><a href="#about-universe" class="nav-link-item">About the universe</a></li>
+                    <li><a href="#gallery" class="nav-link-item">3D Gallery</a></li>
+                    <li><a href="#cases" class="nav-link-item">Author's works</a></li>
+                    <li><a href="#author" class="nav-link-item">About the author</a></li>
+                    <li><a href="#events" class="nav-link-item">Events</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="#contacts" class="contacts-btn">Contacts</a>
+                <button class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+                    <span class="toggle-bar"></span>
+                </button>
+                <button type="button" class="sound-switcher">
+                    <div class="sound-waves">
+                        <span class="wave wave-1"></span>
+                        <span class="wave wave-2"></span>
+                        <span class="wave wave-3"></span>
+                        <span class="wave wave-4"></span>
+                    </div>
+                </button>
+                <audio loop id="ambient-audio">
+                    <!-- Add Assets/ambient.mp3 to enable ambient sound -->
+                </audio>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV DRAWER -->
+    <div class="mobile-nav-drawer hidden">
+        <a href="#about-universe" class="mob-link">About the universe</a>
+        <a href="#gallery" class="mob-link">3D Gallery</a>
+        <a href="#cases" class="mob-link">Author's works</a>
+        <a href="#author" class="mob-link">About the author</a>
+        <a href="#events" class="mob-link">Events</a>
+        <a href="#contacts" class="mob-link flex-contacts-btn">Contacts</a>
+    </div>
+
+    <!-- MAIN WRAPPER -->
+    <div class="content-wrapper">
+
+        <!-- SECTION 1: HERO -->
+        <section class="main-hero margin-bottom" id="about-universe">
+            <div class="hero-info">
+                <div class="container-fluid h-100 d-flex flex-column justify-content-center">
+                    <div class="info-container d-flex flex-column justify-content-center align-items-center text-center">
+                        <h1 class="notranslate hero-title-glow">Building intelligent systems. <span class="d-block">Telling human stories.</span></h1>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="hero-video hero-bg-local"></div>
+                <div class="hero-image">
+                    <div class="video-portal">
+                        <video autoplay loop muted playsinline>
+                            <source src="Assets/gemini_generated_video_2f7139c7.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1.5: NAME AND MOTTO -->
+        <section class="name-motto-section" style="padding: 60px 6% 40px 6%;">
+            <div class="container-fluid d-flex flex-column align-items-center justify-content-center text-center">
+                <h2 class="info-title hero-name-glow" style="margin-top: 0; margin-bottom: 24px; font-size: 56px;">RAHUL PATIL</h2>
+                <p class="hero-motto hero-motto-glow" style="font-size: 20px; line-height: 1.6; max-width: 800px; margin: 0 auto 40px auto; text-align: center;">
+                    AI researcher, student board advisor, and creative writer working at the intersection of logic and expression.
+                </p>
+                <p class="hero-quote" style="font-family: var(--font-heading); font-style: italic; font-size: 22px; color: var(--accent-gold); letter-spacing: 0.05em; text-transform: uppercase;">
+                    "Unaware art thou of thy own existence"
+                </p>
+            </div>
+        </section>
+
+        <!-- SUBSECTION: INTRODUCTION DESCRIPTION -->
+        <section class="intro-description">
+            <div class="container-fluid">
+                <h2 class="intro-heading">ABOUT ME</h2>
+                <div class="intro-p text-anim">
+                    I like to build things that make sense out of complexity. Whether that's writing a machine learning algorithm from scratch, helping shape my college's computing curriculum, or putting together a collection of poetry under my pen name, <strong>RV Patil</strong>, I'm driven by a love for structure and narrative. I believe the best technology needs clear logic, and the best stories need deep empathy. Here is a look at what I've been working on.
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: QUICK HIGHLIGHTS BANNER -->
+        <section class="highlights-banner-section">
+            <div class="container-fluid">
+                <div class="highlights-grid">
+                    <div class="highlight-item op">
+                        <div class="highlight-icon"><i class="fa-solid fa-trophy"></i></div>
+                        <div class="highlight-content">
+                            <h4>Best Paper Award Winner</h4>
+                            <p>Global Tech Convergence 2026</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item op">
+                        <div class="highlight-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <div class="highlight-content">
+                            <h4>Published Patent</h4>
+                            <p>Machine Learning Framework (IN202621020307)</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item op">
+                        <div class="highlight-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="highlight-content">
+                            <h4>DAB Student Representative</h4>
+                            <p>CSE IoT & CSBS, ACPCE</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item op">
+                        <div class="highlight-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="highlight-content">
+                            <h4>AV Luminary Nominee</h4>
+                            <p>Awards 2026</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item op">
+                        <div class="highlight-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <div class="highlight-content">
+                            <h4>Leadership Commendation</h4>
+                            <p>College Principal's Letter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: 3D CONSTELLATION GALLERY -->
+        <section class="threejs-gallery-section" id="gallery">
+            <div class="container-fluid">
+                <div class="gallery-title-wrapper">
+                    <span class="gallery-pretitle">CELESTIAL MAP</span>
+                    <h2 class="gallery-title">CONSTELLATION SPACE</h2>
+                    <p class="gallery-desc">Orbit the starfield. Zoom into 9 stars — each one a project node built by Rahul Patil and collaborators.</p>
+                </div>
+
+                <div id="canvas-container">
+                    <!-- Three.js Canvas mounts here -->
+                    <div class="instructions-overlay">
+                        <span><i class="fa-solid fa-circle-notch fa-spin"></i> DRAG TO ORBIT</span>
+                        <span><i class="fa-solid fa-expand"></i> SCROLL TO ZOOM</span>
+                        <span><i class="fa-solid fa-hand-pointer"></i> CLICK STAR TO ACTIVATE</span>
+                    </div>
+                </div>
+
+                <!-- Floating Project Details Card -->
+                <div id="project-card-overlay" class="project-card-overlay hidden">
+                    <div class="glass-card">
+                        <button class="close-card-btn" id="close-card-btn">
+                            <i class="fa-solid fa-rotate-left"></i> RETURN TO ORBIT
+                        </button>
+                        <div class="card-content">
+                            <span class="card-badge">PROJECT ARCHIVE</span>
+                            <h3 id="card-title">PROJECT NAME</h3>
+                            <p id="card-desc">Detailed descriptions of operations and framework architectures.</p>
+                            <div class="card-tech" id="card-tags">
+                                <!-- Populated dynamically -->
+                            </div>
+                            <a id="card-github" href="https://github.com/Rvpatil-tech" target="_blank" class="github-link-btn">
+                                <i class="fa-brands fa-github"></i> ACCESS REPOSITORY
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PLANET CONNECTIONS (Original video, orbits, and planet graphics) -->
+        <section class="planet-section">
+            <div class="container-fluid">
+                <div class="planet-text-box">
+                    <h2>"EACH PLANET REPRESENTS AN EXPERIMENTAL FIELD OF DEPLOYED FRAMEWORKS AND STORIES"</h2>
+                </div>
+
+                <!-- Rotating visual planetary display -->
+                <div class="planet-video">
+                    <div class="video-container fire-portal-container">
+                        <video autoplay loop muted playsinline class="fire-portal-video">
+                            <source src="Assets/WhatsApp Video 2026-06-05 at 22.12.23.mp4" type="video/mp4">
+                        </video>
+                        <div class="fire-portal-overlay"></div>
+                    </div>
+                    <div class="planet-lines">
+                        <div class="planet-orbit-rings"></div>
+                    </div>
+                    <div class="planet-title-1">
+                        <h3>This is not just code</h3>
+                    </div>
+                    <div class="planet-title-2">
+                        <h3>This is a portal to ideas.</h3>
+                    </div>
+                </div>
+
+                <!-- Connected Planets Layout -->
+                <div class="planet-items">
+                    <div class="svg-connections-container">
+                        <svg viewBox="0 0 1244 398" fill="none" xmlns="http://www.w3.org/2000/svg" class="connection-svg">
+                            <path class="connection-path" d="M598 0.5C598 86 515.5 298.4 375.5 332" stroke="#E1D9C1" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+                            <path class="connection-path" d="M597.5 0.5C679.5 92.1667 830.9 303.4 768.5 397" stroke="#E1D9C1" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+                            <path class="connection-path" d="M597.5 0.5C943 207.5 1000 254.5 1243 265.5" stroke="#E1D9C1" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+                            <path class="connection-path" d="M598 0.5C433.167 28.6667 320 107 0.5 295" stroke="#E1D9C1" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+                        </svg>
+                    </div>
+
+                    <!-- Individual Planet PNGs with transparent bg + click popups -->
+                    <div class="planet planet-1 op planet-clickable" data-achievement="Best Paper Award" data-detail="Won Best Paper at Global Tech Convergence 2026 for Stake-Aware Learning research (Paper P72). A landmark validation for the ML framework.">
+                        <img src="Assets/planet1.png" alt="Planet 1: Technical Focus" loading="lazy" style="mix-blend-mode:screen; background:transparent;">
+                        <div class="planet-label">AI Research</div>
+                    </div>
+                    <div class="planet planet-2 op planet-clickable" data-achievement="Published Patent" data-detail="Indian Patent IN202621020307 — Stake-Aware Learning (SAL), a paradigm for training high-stakes AI systems.">
+                        <img src="Assets/planet2.png" alt="Planet 2: Patent" loading="lazy" style="mix-blend-mode:screen; background:transparent;">
+                        <div class="planet-label">Patent SAL</div>
+                    </div>
+                    <div class="planet planet-3 op planet-clickable" data-achievement="Tensor Talezz Founder" data-detail="Founded Tensor Talezz in February 2026 — a technical community bridging the gap between learning and real-world building.">
+                        <img src="Assets/planet3.png" alt="Planet 3: Tensor Talezz" loading="lazy" style="mix-blend-mode:screen; background:transparent;">
+                        <div class="planet-label">Tensor Talezz</div>
+                    </div>
+                    <div class="planet planet-4 op planet-clickable" data-achievement="DAB Student Advisory" data-detail="Selected as the student voice on the Department Advisory Board for CSE (IoT) & CSBS at ACPCE. Representing peers in curriculum design.">
+                        <img src="Assets/planets.png" alt="Planet 4: Advisory" loading="lazy" style="mix-blend-mode:screen; background:transparent;">
+                        <div class="planet-label">DAB Advisory</div>
+                    </div>
+
+                    <!-- Planet Achievement Popup -->
+                    <div class="planet-achievement-popup hidden" id="planet-popup">
+                        <button class="planet-popup-close" id="planet-popup-close"><i class="fa-solid fa-xmark"></i></button>
+                        <div class="planet-popup-icon"><i class="fa-solid fa-star"></i></div>
+                        <h4 id="planet-popup-title">Achievement</h4>
+                        <p id="planet-popup-detail">Detail here.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PROJECTS / CASES GRID -->
+        <section class="main-cases margin-bottom" id="cases">
+            <div class="container-fluid">
+                <div class="cases-container">
+                    <div class="cases-video s-item d-flex align-items-center justify-content-center">
+                        <div class="video-container cases-portrait-circle">
+                            <img src="Assets/rvimage.jpeg" alt="Rahul Patil" class="cases-portrait-img">
+                        </div>
+                    </div>
+                    <div class="cases-titles s-item text-center d-flex flex-column align-items-center justify-content-center">
+                        <h2>Author's Works</h2>
+                        <h3>A chronicle of logic, leadership, and storytelling.</h3>
+                    </div>
+                    <div class="cases-list s-item">
+                        <!-- Category: Engineering & Strategy -->
+                        <h3 class="category-heading">// Category: Engineering & Strategy</h3>
+                        <div class="row align-items-start justify-content-between">
+                            <!-- Project 1: Project SAL -->
+                            <a href="https://github.com/Rvpatil-tech" target="_blank" class="item op">
+                                <div class="item-image">
+                                    <div class="image-container">
+                                        <img width="1200" height="900" src="Assets/project_sal.png" loading="lazy" class="attachment-full size-full wp-post-image" alt="Project SAL" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[01]</div>
+                                        <div class="name">Project SAL (Patent IN202621020307)</div>
+                                    </div>
+                                    <div class="date">// Early 2026</div>
+                                </div>
+                            </a>
+
+                            <!-- Project 2: NeuroMail Agent -->
+                            <a href="https://github.com/Rvpatil-tech/NeuroMail" target="_blank" class="item op">
+                                <div class="item-image">
+                                    <div class="image-container">
+                                        <img width="1200" height="900" src="Assets/project_cybersec.png" loading="lazy" class="attachment-full size-full wp-post-image" alt="NeuroMail Agent" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[02]</div>
+                                        <div class="name">NeuroMail Agent (AI Email Agent)</div>
+                                    </div>
+                                    <div class="date">// Late 2025</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="row align-items-start justify-content-between">
+                            <!-- Project 3: DAB Student Advisory Work -->
+                            <a href="https://github.com/Rvpatil-tech" target="_blank" class="item op small">
+                                <div class="item-image">
+                                    <div class="image-container">
+                                        <img width="1200" height="900" src="Assets/achievement_badge.png" loading="lazy" class="attachment-full size-full wp-post-image" alt="DAB Advisory Work" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[03]</div>
+                                        <div class="name">DAB Student Advisory Work</div>
+                                    </div>
+                                    <div class="date">// May 2026</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Category: Creative Writing (RV Patil) -->
+                        <h3 class="category-heading">// Category: Creative Writing (RV Patil)</h3>
+                        <div class="row align-items-start justify-content-between">
+                            <!-- Book 1: A Promise That Was Never Kept -->
+                            <a href="https://store.pothi.com/book/rv-patil-promise-was-never-kept/" target="_blank" class="item op small">
+                                <div class="item-image">
+                                    <div class="image-container book-cover-container">
+                                        <img src="Assets/A promise that was never kept.jpeg" loading="lazy" class="attachment-full size-full wp-post-image" alt="A Promise That Was Never Kept" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[04]</div>
+                                        <div class="name">A Promise That Was Never Kept</div>
+                                    </div>
+                                    <div class="date">// Pothi.com</div>
+                                </div>
+                            </a>
+
+                            <!-- Book 2: In the Embrace of Calm -->
+                            <a href="https://store.pothi.com/book/rv-patil-embrace-calm/" target="_blank" class="item op small">
+                                <div class="item-image">
+                                    <div class="image-container book-cover-container">
+                                        <img src="Assets/In the embrace of calm.jpeg" loading="lazy" class="attachment-full size-full wp-post-image" alt="In the Embrace of Calm" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[05]</div>
+                                        <div class="name">In the Embrace of Calm</div>
+                                    </div>
+                                    <div class="date">// Pothi.com</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="row align-items-start justify-content-between">
+                            <!-- Book 3: The Twelve Drops of Rain -->
+                            <a href="https://store.pothi.com/book/rv-patil-twelve-drops-rain-art-human-control/" target="_blank" class="item op small">
+                                <div class="item-image">
+                                    <div class="image-container book-cover-container">
+                                        <img src="Assets/The_Twelve_Drops.jpeg" loading="lazy" class="attachment-full size-full wp-post-image" alt="The Twelve Drops of Rain" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[06]</div>
+                                        <div class="name">The Twelve Drops of Rain</div>
+                                    </div>
+                                    <div class="date">// Pothi.com</div>
+                                </div>
+                            </a>
+
+                            <!-- Book 4: The Thousand Faces -->
+                            <a href="https://store.pothi.com/book/rv-patil-thousand-faces/" target="_blank" class="item op small">
+                                <div class="item-image">
+                                    <div class="image-container book-cover-container">
+                                        <img src="Assets/The thousand faces.jpeg" loading="lazy" class="attachment-full size-full wp-post-image" alt="The Thousand Faces" decoding="async">
+                                    </div>
+                                </div>
+                                <div class="d-md-flex align-items-start justify-content-between">
+                                    <div class="item-name d-flex align-items-start">
+                                        <div class="number">[07]</div>
+                                        <div class="name">The Thousand Faces</div>
+                                    </div>
+                                    <div class="date">// Pothi.com</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: MOUNTAIN PARALLAX SECTION -->
+        <section class="mount-section">
+            <div class="mount-titles">
+                <div class="container-fluid">
+                    <h2>BETWEEN THE PEAK AND THE ABYSS: THE BIRTH OF INSPIRATION</h2>
+                    <div class="section-anons anim-text">I explore the edge of computing frameworks, from cloud coordinates to deep neural networks, seeking the boundary where logic meets creative expression.</div>
+                </div>
+            </div>
+            <div class="mount-animate" data-parallax-layers>
+                <div class="mount-bg" data-parallax-layer="1">
+                    <img src="Assets/mountain_painted.png" alt="Painted Mountain Illustration" class="mount-painting-img">
+                </div>
+                <div class="mount-parallax" data-parallax-layer="2">
+                    <div class="mount-mist-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: AUTHOR BIO SECTION -->
+        <section class="main-about margin-bottom" id="author">
+            <div class="container-fluid">
+                <div class="about-images d-flex align-items-start justify-content-center gap-4">
+                    <div class="image image-1 op">
+                        <img src="Assets/hero_portrait.png" alt="Rahul Patil Portrait" loading="lazy">
+                    </div>
+                    <div class="image image-2 op">
+                        <img src="Assets/achievement_badge.png" alt="Principal Letter of Appreciation Badge" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="d-lg-flex align-items-start justify-content-between op">
+                        <h2>Core Capabilities & Skills</h2>
+                        <div class="anons op">
+                            <ul class="capabilities-list">
+                                <li>
+                                    <strong>AI Research & Paradigm Design:</strong> Designing loss functions, working on Stake-Aware Learning architectures, and building smart automation agents.
+                                </li>
+                                <li>
+                                    <strong>Academic Strategy & Leadership:</strong> Representing student interests on advisory boards, structuring curriculum feedback, and building tech communities from the ground up.
+                                </li>
+                                <li>
+                                    <strong>Cybersecurity Automation:</strong> Writing custom Python/shell scripts, handling OSINT investigations, and mapping out security frameworks.
+                                </li>
+                                <li>
+                                    <strong>Creative Writing & Publishing:</strong> Independent publishing on Writco and Pothi, world-building (Arlo & Iris), and handling book layouts.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Rvpatil-tech" target="_blank" class="link-default">
+                        <span data-attr="more details via github"><span>more details via github</span></span>
+                    </a>
+                </div>
+                <div class="about-bg op">
+                    <svg viewBox="0 0 500 500" class="bg-1" style="width: 100%; height: 100%; position: absolute; top:0; left:0; pointer-events:none; opacity:0.15; animation: spin-clockwise 60s linear infinite;">
+                        <circle cx="250" cy="250" r="230" stroke="#E1D9C1" stroke-width="1.5" fill="none" stroke-dasharray="5 15" />
+                    </svg>
+                    <svg viewBox="0 0 500 500" class="bg-2" style="width: 100%; height: 100%; position: absolute; top:0; left:0; pointer-events:none; opacity:0.1; animation: spin-counter 40s linear infinite;">
+                        <circle cx="250" cy="250" r="180" stroke="#E1D9C1" stroke-width="1" fill="none" stroke-dasharray="10 5" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: EVENTS TIMELINE -->
+        <section class="events-section" id="events">
+            <div class="container-fluid">
+                <div class="section-title-center text-center">
+                    <h2>MISSION CHRONICLES</h2>
+                    <p>Timeline details of operations, milestone achievements, and platform launches.</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-vertical-bar"></div>
+                    <!-- Spaceship that travels down timeline -->
+                    <div class="timeline-spaceship" id="timeline-spaceship">
+                        <svg viewBox="0 0 40 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 2 L34 38 L20 30 L6 38 Z" fill="#E1D9C1" opacity="0.9"/>
+                            <ellipse cx="20" cy="32" rx="5" ry="4" fill="#8A8B9C" opacity="0.7"/>
+                            <path d="M14 38 L8 58 L20 48 L32 58 L26 38Z" fill="rgba(225,160,60,0.7)"/>
+                            <path d="M16 42 L12 56 L20 50 L28 56 L24 42Z" fill="rgba(255,220,100,0.5)"/>
+                        </svg>
+                    </div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-card-item left">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">Late 2025</span>
+                            <h3 class="timeline-card-title">Blueprints of Defence</h3>
+                            <p>Spent 104 days writing a comprehensive cybersecurity handbook covering infrastructure defense, threat analysis, and security automation. The process included building custom Python and shell scripts for defense operations, culminating in a detailed final draft that documents the full methodology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-card-item right">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">Early 2026</span>
+                            <h3 class="timeline-card-title">Patent Published: Project SAL</h3>
+                            <p>Developed a new machine learning approach called Stake-Aware Learning (SAL) to optimize how AI models handle high-stakes scenarios. It’s been an incredible learning process, culminating in the official publication of Indian Patent IN202621020307.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-card-item left">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">February 2026</span>
+                            <h3 class="timeline-card-title">Founded Tensor Talezz</h3>
+                            <p>Founded <em>Tensor Talezz</em>, a technical community built to bridge the gap between learning to code and building real-world projects. My collaborator Shreya Waghmare joined me in bringing this vision to life. As the Founder, I set the direction, manage the brand, and lead our engineering initiatives.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-card-item right">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-image"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">March 2026</span>
+                            <h3 class="timeline-card-title">Launching 'Promptrix Edition One'</h3>
+                            <p>Organized and judged our community's first prompt-based AI image generation challenge. Built a dynamic leaderboard to track submissions and had an amazing time seeing how creative people could get with generative AI.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-card-item left">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">April 2026</span>
+                            <h3 class="timeline-card-title">Best Paper Win at Global Tech Convergence</h3>
+                            <p>Took our research paper on Stake-Aware Learning (Paper P72) to a global tech convergence. After a rigorous peer-review process, I presented our findings and we walked away with the <strong>Best Paper Award</strong>—a massive validation for the framework.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 6 -->
+                    <div class="timeline-card-item right">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">April 16, 2026</span>
+                            <h3 class="timeline-card-title">Aura Revoir & A Thank You from the Principal</h3>
+                            <p>Served as the College Cultural Secretary and put everything into organizing and anchoring our <em>Aura Revoir</em> farewell event in Room 506. It was an intense day, but it went off beautifully, and I was deeply honored to receive a formal Letter of Appreciation from our Principal for leading the team.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 7 -->
+                    <div class="timeline-card-item left">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">May 2026</span>
+                            <h3 class="timeline-card-title">AV Luminary Awards Nomination</h3>
+                            <p>Incredibly grateful to have been nominated for the 2026 AV Luminary Awards, which recognizes students showing genuine leadership and execution across both technical innovation and campus culture.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 8 -->
+                    <div class="timeline-card-item right">
+                        <div class="timeline-dot-marker">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-card-box op">
+                            <span class="timeline-card-date">Current Focus</span>
+                            <h3 class="timeline-card-title">Student Representative on the Department Advisory Board</h3>
+                            <p>Formally selected to join the Department Advisory Board for the CSE (IoT) and CSBS engineering departments at A C Patil College of Engineering. As the voice for my fellow students, I sit down with industry veterans and faculty heads to review our curriculum, talk about industry gaps, and help ensure our labs and courses are actually preparing students for the real world.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: CONTACTS & FOOTER -->
+        <footer class="footer" id="contacts">
+            <div class="container-fluid">
+                
+                <!-- Subscription / Form Header -->
+                <div class="footer-form-wrapper">
+                    <h2>Let's connect</h2>
+                    <h3>Building intelligent systems. Telling human stories.</h3>
+                    <p class="form-desc text-anim">I'm always down to chat about machine learning research, community building, curriculum ideas, or poetry. Feel free to reach out directly through the channels below.</p>
+                </div>
+
+                <!-- Footer Main Grid -->
+                <div class="footer-grid-row">
+                    <div class="footer-col-left op">
+                        <a href="#about-universe" class="logo">
+                            <span>RP</span><span class="logo-dot">.</span>
+                        </a>
+                        <nav class="footer-navigation">
+                            <ul>
+                                <li><a href="#about-universe">About the universe</a></li>
+                                <li><a href="#gallery">3D Gallery</a></li>
+                                <li><a href="#cases">Author's works</a></li>
+                                <li><a href="#author">About the author</a></li>
+                                <li><a href="#events">Events</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="footer-col-right">
+                        <a href="mailto:rahulvpatil098@gmail.com" class="footer-contact-link op">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <span class="contact-value">rahulvpatil098@gmail.com</span>
+                        </a>
+                        
+                        <div class="footer-social-row op">
+                            <a href="https://www.linkedin.com/in/rahul-patil098" target="_blank" class="footer-social-badge">
+                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="https://github.com/Rvpatil-tech" target="_blank" class="footer-social-badge">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://writco.in/" target="_blank" class="footer-social-badge">
+                                <i class="fa-solid fa-pen-nib"></i> Writco
+                            </a>
+                            <a href="https://pothi.com" target="_blank" class="footer-social-badge">
+                                <i class="fa-solid fa-book"></i> Pothi
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Base Legal row -->
+                <div class="footer-bottom-bar">
+                    <div class="bottom-copy">© 2026 Portfolio by rahul patil</div>
+                    <div class="bottom-credit">
+                        <span>Website agency:</span>
+                        <a href="https://github.com/Rvpatil-tech" target="_blank" class="agency-credit-link">tensor talezz labs</a>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Script Import Order -->
+    <!-- Three.js (r128) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP & ScrollTrigger (3.12.2) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis Smooth Scroll (1.0.42) -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Main Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>
