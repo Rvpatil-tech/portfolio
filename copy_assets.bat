@@ -9,5 +9,6 @@ copy /y "C:\Users\DELL\.gemini\antigravity-ide\brain\eac32d57-0d52-4e12-a6d4-5dd
 copy /y "C:\Users\DELL\.gemini\antigravity-ide\brain\eac32d57-0d52-4e12-a6d4-5ddc1489bd45\project_sal_1780676292707.png" "D:\Hacks\Portfolio\Assets\project_sal.png"
 copy /y "C:\Users\DELL\.gemini\antigravity-ide\brain\eac32d57-0d52-4e12-a6d4-5ddc1489bd45\project_tensor_1780676319180.png" "D:\Hacks\Portfolio\Assets\project_tensor.png"
 copy /y "C:\Users\DELL\.gemini\antigravity-ide\brain\eac32d57-0d52-4e12-a6d4-5ddc1489bd45\mountain_painted_1780678292271.png" "D:\Hacks\Portfolio\Assets\mountain_painted.png"
+copy /y "C:\Users\DELL\.gemini\antigravity-ide\brain\022b2607-f1d2-4d56-8949-6219d8591d74\hero_watercolour_1781153149808.png" "D:\Hacks\Portfolio\Assets\hero_watercolour.png"
 echo Assets copied successfully!
 pause
